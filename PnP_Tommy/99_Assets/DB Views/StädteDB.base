@@ -1,0 +1,21 @@
+formulas:
+  Image: image(bild)
+views:
+  - type: cards
+    name: Städte
+    filters:
+      and:
+        - kategorie == "Stadt"
+    order:
+      - title
+      - einwohnerzahl
+    sort:
+      - property: einwohnerzahl
+        direction: DESC
+    rowHeight: tall
+    imageAspectRatio: 0.8
+    imageFit: contain
+    image: formula.Image
+    cardSize: 200
+    columnSize:
+      note.einwohnerzahl: 163

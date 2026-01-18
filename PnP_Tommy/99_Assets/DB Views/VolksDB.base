@@ -1,0 +1,19 @@
+formulas:
+  images: image(bild)
+views:
+  - type: table
+    name: Völker
+    filters:
+      and:
+        - kategorie == "Volk"
+    order:
+      - file.name
+      - region
+      - formula.images
+    image: note.bild
+    imageAspectRatio: 1.55
+    imageFit: contain
+    rowHeight: extra
+    markers: bullet
+    columnSize:
+      formula.images: 284

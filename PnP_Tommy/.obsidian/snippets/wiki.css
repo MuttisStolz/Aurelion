@@ -1,0 +1,6 @@
+.markdown-preview-view img {
+  float: right;
+  max-width: 300px;
+  margin: 0 0 1em 1em;
+  border-radius: 6px;
+}
